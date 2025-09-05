@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ReneiKanae/Anti-AFK-By-Renei/main/Anti%20afk%20Renei"))()
